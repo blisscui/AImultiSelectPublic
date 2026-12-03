@@ -1,0 +1,37 @@
+{
+  "raw_counts": {
+    "participants_file_rows": 114,
+    "response_trials": 5860,
+    "responses_unique_pids": 113,
+    "aq_file_rows": 112,
+    "aq_unique_pids": 112
+  },
+  "per_source_complete": {
+    "demographics_complete_pids": 114,
+    "aq_complete_pids": 112,
+    "response_pids": 113
+  },
+  "canonical_sample": {
+    "n": 112,
+    "first_pid": 9,
+    "last_pid": 126
+  },
+  "trial_completeness_within_canonical": {
+    "n_trials": 5824,
+    "trials_with_all_13_emotions": 5824,
+    "trials_with_authenticity": 5824,
+    "trials_with_rt": 5824
+  },
+  "dropped_participants": {
+    "count": 2,
+    "by_pid": {
+      "55": [
+        "no-responses",
+        "no-aq-questionnaire"
+      ],
+      "70": [
+        "no-aq-questionnaire"
+      ]
+    }
+  }
+}

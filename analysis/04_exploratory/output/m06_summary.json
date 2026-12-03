@@ -1,0 +1,141 @@
+{
+  "n_trials": 5824,
+  "n_pids": 112,
+  "n_tests": 78,
+  "n_significant_uncorrected": 23,
+  "n_significant_fdr": 12,
+  "fdr_significant_cells": [
+    {
+      "predictor": "aq_total",
+      "emotion": "contempt",
+      "beta_predictor_x_target": 0.05114180113117731,
+      "se": 0.01703671163797365,
+      "p": 0.002683366925076234,
+      "converged": true,
+      "p_fdr": 0.025920642427981193,
+      "sig_05_uncorrected": true,
+      "sig_05_fdr": true
+    },
+    {
+      "predictor": "aq_social",
+      "emotion": "contempt",
+      "beta_predictor_x_target": 0.20285875783949234,
+      "se": 0.04495684355249813,
+      "p": 6.412844445117672e-06,
+      "converged": true,
+      "p_fdr": 0.00016673395557305947,
+      "sig_05_uncorrected": true,
+      "sig_05_fdr": true
+    },
+    {
+      "predictor": "aq_social",
+      "emotion": "embarrassment",
+      "beta_predictor_x_target": 0.10276124983885215,
+      "se": 0.029629365508716574,
+      "p": 0.0005239121447755134,
+      "converged": true,
+      "p_fdr": 0.005837878184641434,
+      "sig_05_uncorrected": true,
+      "sig_05_fdr": true
+    },
+    {
+      "predictor": "aq_social",
+      "emotion": "interest",
+      "beta_predictor_x_target": 0.09077404064338351,
+      "se": 0.03057726595474414,
+      "p": 0.002990843357074753,
+      "converged": true,
+      "p_fdr": 0.025920642427981193,
+      "sig_05_uncorrected": true,
+      "sig_05_fdr": true
+    },
+    {
+      "predictor": "aq_attn_switch",
+      "emotion": "anger",
+      "beta_predictor_x_target": -0.15025834449712971,
+      "se": 0.052121172859296946,
+      "p": 0.00394075341549883,
+      "converged": true,
+      "p_fdr": 0.030737876640890876,
+      "sig_05_uncorrected": true,
+      "sig_05_fdr": true
+    },
+    {
+      "predictor": "aq_attn_switch",
+      "emotion": "fear",
+      "beta_predictor_x_target": -0.15792235444505495,
+      "se": 0.04186805179989326,
+      "p": 0.0001620053118222077,
+      "converged": true,
+      "p_fdr": 0.0031591035805330504,
+      "sig_05_uncorrected": true,
+      "sig_05_fdr": true
+    },
+    {
+      "predictor": "aq_attn_detail",
+      "emotion": "awe",
+      "beta_predictor_x_target": -0.1880818407580466,
+      "se": 0.0391808933220567,
+      "p": 1.5839181225297934e-06,
+      "converged": true,
+      "p_fdr": 6.177280677866195e-05,
+      "sig_05_uncorrected": true,
+      "sig_05_fdr": true
+    },
+    {
+      "predictor": "aq_attn_detail",
+      "emotion": "interest",
+      "beta_predictor_x_target": -0.12238763148219338,
+      "se": 0.03471571670523386,
+      "p": 0.0004228049867574617,
+      "converged": true,
+      "p_fdr": 0.005496464827847001,
+      "sig_05_uncorrected": true,
+      "sig_05_fdr": true
+    },
+    {
+      "predictor": "aq_attn_detail",
+      "emotion": "shame",
+      "beta_predictor_x_target": -0.11718709432952075,
+      "se": 0.043830609937581,
+      "p": 0.007503385682651018,
+      "converged": true,
+      "p_fdr": 0.04877200693723161,
+      "sig_05_uncorrected": true,
+      "sig_05_fdr": true
+    },
+    {
+      "predictor": "aq_communication",
+      "emotion": "contempt",
+      "beta_predictor_x_target": 0.16967578570288533,
+      "se": 0.04809037892721131,
+      "p": 0.0004182870959683598,
+      "converged": true,
+      "p_fdr": 0.005496464827847001,
+      "sig_05_uncorrected": true,
+      "sig_05_fdr": true
+    },
+    {
+      "predictor": "aq_communication",
+      "emotion": "disgust",
+      "beta_predictor_x_target": 0.13809972340187013,
+      "se": 0.04894726876494924,
+      "p": 0.00478148488252668,
+      "converged": true,
+      "p_fdr": 0.03390507462155282,
+      "sig_05_uncorrected": true,
+      "sig_05_fdr": true
+    },
+    {
+      "predictor": "aq_imagination",
+      "emotion": "awe",
+      "beta_predictor_x_target": 0.29291577911888395,
+      "se": 0.05487659734173859,
+      "p": 9.412391106301856e-08,
+      "converged": true,
+      "p_fdr": 7.341665062915448e-06,
+      "sig_05_uncorrected": true,
+      "sig_05_fdr": true
+    }
+  ]
+}

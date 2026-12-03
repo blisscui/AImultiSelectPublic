@@ -1,0 +1,31 @@
+{
+  "n_trials": 5824,
+  "emotion_level_tie_inclusive": 0.45501373626373626,
+  "emotion_level_ci": [
+    0.44419309644327876,
+    0.4668527360844107
+  ],
+  "cluster_sum": 0.8768028846153846,
+  "cluster_sum_ci": [
+    0.8658733963997717,
+    0.8870883256442811
+  ],
+  "trials_with_cluster_tie": 68,
+  "pct_trials_cluster_tie": 0.011675824175824176,
+  "per_cluster_cluster_sum": {
+    "self-conscious negative": 0.9646314221891288,
+    "positive": 0.724484104852203,
+    "high-arousal / epistemic": 0.9274553571428571,
+    "hostile-rejection": 0.9415922619047619
+  },
+  "per_cluster_emotion_level": {
+    "self-conscious negative": 0.33879374534623974,
+    "positive": 0.37646402677077523,
+    "high-arousal / epistemic": 0.5818452380952381,
+    "hostile-rejection": 0.5491071428571429
+  },
+  "null_mean": 0.5379952896062271,
+  "null_95th": 0.6459277701465199,
+  "null_max": 0.8294127747252747,
+  "p_perm": 9.999000099990002e-05
+}

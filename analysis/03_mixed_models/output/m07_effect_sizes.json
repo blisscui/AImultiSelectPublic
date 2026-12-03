@@ -1,0 +1,69 @@
+{
+  "n_pids": 112,
+  "n_trials": 5824,
+  "m02_overall_accuracy": {
+    "model": "accuracy ~ AQ_total (logistic)",
+    "focal": "aq_total_centered",
+    "beta": 0.003750525920528536,
+    "se": 0.004455321994104113,
+    "p": 0.3998954051830238,
+    "mcfadden_r2": 8.826922205240617e-05,
+    "tjur_d": 0.00012181742024780506,
+    "bootstrap_95ci": {
+      "n_boot": 1000,
+      "n_valid": 1000,
+      "ci_lo_2.5": -0.004447506817634322,
+      "ci_hi_97.5": 0.0114063260137872,
+      "median": 0.003373544178215728,
+      "mean": 0.0034897190778567923,
+      "sd": 0.004098268051474343
+    }
+  },
+  "m03_authenticity_accuracy": {
+    "model": "accuracy ~ authenticity (logistic)",
+    "focal": "authenticity_centered",
+    "beta": 0.029053064337114836,
+    "se": 0.007230733745179142,
+    "p": 5.869501865209753e-05,
+    "or_per_unit": 1.0294792216582112,
+    "or_per_10units": 1.3371368426035204,
+    "mcfadden_r2": 0.002015274125749311,
+    "tjur_d": 0.0027788798787017344,
+    "bootstrap_95ci_beta": {
+      "n_boot": 1000,
+      "n_valid": 1000,
+      "ci_lo_2.5": 0.014563693629734299,
+      "ci_hi_97.5": 0.04373664415243241,
+      "median": 0.02880183119375912,
+      "mean": 0.02907683503383587,
+      "sd": 0.007339842450602265
+    },
+    "bootstrap_95ci_or_per_10": {
+      "ci_lo": 1.1567761283768863,
+      "ci_hi": 1.548623453033666
+    }
+  },
+  "m04_contempt_aq_social": {
+    "model": "contempt ~ AQ_social \u00d7 target (LMM)",
+    "focal": "aq_social_centered:target_is_contempt",
+    "beta": 0.20285875783949234,
+    "se": 0.04495684355249813,
+    "p": 6.412844445117672e-06,
+    "marginal_r2_full_model": 0.012266303955278387,
+    "focal_term_r2_share": 0.0035359806340773763,
+    "var_components": {
+      "fixed_effects": 0.05486288180466133,
+      "random_intercept_pid": 0.2418592266898557,
+      "residual": 4.175927681098619
+    },
+    "bootstrap_95ci_beta": {
+      "n_boot": 200,
+      "n_valid": 200,
+      "ci_lo_2.5": 0.021976223180208962,
+      "ci_hi_97.5": 0.36801685909091314,
+      "median": 0.18405449983122874,
+      "mean": 0.18969014349497165,
+      "sd": 0.09039378331356461
+    }
+  }
+}

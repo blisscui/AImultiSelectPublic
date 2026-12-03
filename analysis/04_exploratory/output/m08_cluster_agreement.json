@@ -1,0 +1,54 @@
+{
+  "n_trials_total": 5824,
+  "n_participants": 112,
+  "n_valid_trials_top": 5824,
+  "n_valid_trials_clustersum": 5824,
+  "n_bootstrap_reps": 1000,
+  "rates": {
+    "emotion_agreement": {
+      "estimate": 0.43063186813186816,
+      "boot_ci": [
+        0.42039936588657745,
+        0.4416013258254971
+      ]
+    },
+    "cluster_agreement_top1": {
+      "estimate": 0.868646978021978,
+      "boot_ci": [
+        0.8567478102152115,
+        0.879831072165222
+      ],
+      "lift_vs_emotion_pp": 43.801510989010985
+    },
+    "cluster_agreement_summed": {
+      "estimate": 0.8770604395604396,
+      "boot_ci": [
+        0.8669516472711808,
+        0.8872329845746426
+      ],
+      "lift_vs_emotion_pp": 44.64285714285714
+    }
+  },
+  "per_cluster": {
+    "self-conscious negative": {
+      "n_trials": 1343,
+      "emotion_agreement": 0.31720029784065523,
+      "cluster_top_agreement": 0.9501116902457185
+    },
+    "positive": {
+      "n_trials": 1793,
+      "emotion_agreement": 0.3485778025655326,
+      "cluster_top_agreement": 0.7055214723926381
+    },
+    "high-arousal / epistemic": {
+      "n_trials": 1344,
+      "emotion_agreement": 0.5558035714285714,
+      "cluster_top_agreement": 0.9360119047619048
+    },
+    "hostile-rejection": {
+      "n_trials": 1344,
+      "emotion_agreement": 0.5282738095238095,
+      "cluster_top_agreement": 0.9375
+    }
+  }
+}

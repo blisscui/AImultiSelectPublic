@@ -1,0 +1,8 @@
+{
+  "_doc": "Every random seed used anywhere in the analysis pipeline. Scripts must read from this file rather than hardcoding seeds, so that changing a seed here changes it everywhere consistently.",
+  "global": 20260501,
+  "bootstrap_participant_ci": 20260501,
+  "kmeans_clustering": 42,
+  "scatter_jitter": 42,
+  "_audit": "01_data_audit uses no randomness."
+}

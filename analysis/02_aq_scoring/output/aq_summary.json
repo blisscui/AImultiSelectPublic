@@ -1,0 +1,85 @@
+{
+  "n": 112,
+  "aq_total": {
+    "n": 112,
+    "mean": 18.848214285714285,
+    "sd": 5.930847472111531,
+    "min": 8.0,
+    "p25": 14.0,
+    "median": 18.0,
+    "p75": 22.0,
+    "max": 40.0
+  },
+  "subscales": {
+    "aq_social": {
+      "n": 112,
+      "mean": 2.4375,
+      "sd": 2.2452402106686944,
+      "min": 0.0,
+      "p25": 1.0,
+      "median": 2.0,
+      "p75": 4.0,
+      "max": 9.0
+    },
+    "aq_attn_switch": {
+      "n": 112,
+      "mean": 5.410714285714286,
+      "sd": 2.029305883321282,
+      "min": 0.0,
+      "p25": 4.0,
+      "median": 6.0,
+      "p75": 7.0,
+      "max": 10.0
+    },
+    "aq_attn_detail": {
+      "n": 112,
+      "mean": 6.151785714285714,
+      "sd": 1.982853623999637,
+      "min": 1.0,
+      "p25": 5.0,
+      "median": 6.0,
+      "p75": 7.25,
+      "max": 10.0
+    },
+    "aq_communication": {
+      "n": 112,
+      "mean": 2.642857142857143,
+      "sd": 2.100438147587406,
+      "min": 0.0,
+      "p25": 1.0,
+      "median": 2.0,
+      "p75": 4.0,
+      "max": 10.0
+    },
+    "aq_imagination": {
+      "n": 112,
+      "mean": 2.205357142857143,
+      "sd": 1.4150948961089376,
+      "min": 0.0,
+      "p25": 1.0,
+      "median": 2.0,
+      "p75": 3.0,
+      "max": 6.0
+    }
+  },
+  "group_splits": {
+    "cutoff_26_woodbury_smith": {
+      "Low": 94,
+      "High": 18
+    },
+    "cutoff_32_baron_cohen": {
+      "Low": 109,
+      "High": 3
+    },
+    "median_split": {
+      "Low": 61,
+      "High": 51
+    }
+  },
+  "median_aq": 18.0,
+  "legacy_cross_check": {
+    "legacy_file": "participant_aq_scores.csv",
+    "n_pids_in_both": 112,
+    "n_disagreements": 0
+  }
+}

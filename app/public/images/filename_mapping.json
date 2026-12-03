@@ -1,0 +1,80 @@
+{
+  "amusement": {
+    "1.png": "amusement_american_indian_or_alaska_native_male_young_adult_9.png",
+    "2.png": "amusement_asian_female_young_adult_64.png",
+    "3.png": "amusement_black_male_young_adult_4.png",
+    "4.png": "amusement_white_female_teenager_32.png"
+  },
+  "anger": {
+    "1.png": "anger_american_indian_or_alaska_native_male_teenager_92.png",
+    "2.png": "anger_black_female_older_adult_82.png",
+    "3.png": "anger_hispanic-latino_male_older_adult_67.png",
+    "4.png": "anger_native_hawaiian_or_other_pacific_islander_female_teenager_49.png"
+  },
+  "awe": {
+    "1.png": "awe_american_indian_or_alaska_native_female_teenager_98.png",
+    "2.png": "awe_black_male_teenager_61.png",
+    "3.png": "awe_native_hawaiian_or_other_pacific_islander_female_older_adult_42.png",
+    "4.png": "awe_white_female_young_adult_91.png"
+  },
+  "contempt": {
+    "1.png": "contempt_asian_female_young_adult_75.png",
+    "2.png": "contempt_asian_male_teenager_29.png",
+    "3.png": "contempt_two_or_more_races_male_teenager_97.png",
+    "4.png": "contempt_white_female_middle-aged_adult_72.png"
+  },
+  "disgust": {
+    "1.png": "disgust_american_indian_or_alaska_native_male_middle-aged_adult_53.png",
+    "2.png": "disgust_asian_female_older_adult_46.png",
+    "3.png": "disgust_hispanic-latino_female_middle-aged_adult_38.png",
+    "4.png": "disgust_white_male_middle-aged_adult_58.png"
+  },
+  "embarrassment": {
+    "1.png": "embarrassment_american_indian_or_alaska_native_female_teenager_95.png",
+    "2.png": "embarrassment_asian_male_young_adult_55.png",
+    "3.png": "embarrassment_black_male_middle-aged_adult_56.png",
+    "4.png": "embarrassment_hispanic-latino_male_middle-aged_adult_47.png"
+  },
+  "fear": {
+    "1.png": "fear_asian_female_young_adult_78.png",
+    "2.png": "fear_black_female_middle-aged_adult_62.png",
+    "3.png": "fear_native_hawaiian_or_other_pacific_islander_female_middle-aged_adult_90.png",
+    "4.png": "fear_two_or_more_races_male_older_adult_8.png"
+  },
+  "happiness": {
+    "1.png": "happiness_asian_female_teenager_17.png",
+    "2.png": "happiness_black_male_older_adult_54.png",
+    "3.png": "happiness_native_hawaiian_or_other_pacific_islander_male_teenager_68.png",
+    "4.png": "happiness_two_or_more_races_female_young_adult_76.png"
+  },
+  "interest": {
+    "1.png": "interest_asian_female_older_adult_66.png",
+    "2.png": "interest_black_male_teenager_69.png",
+    "3.png": "interest_hispanic-latino_male_middle-aged_adult_65.png",
+    "4.png": "interest_white_female_middle-aged_adult_60.png"
+  },
+  "pride": {
+    "1.png": "pride_asian_male_young_adult_84.png",
+    "2.png": "pride_black_female_teenager_5.png",
+    "3.png": "pride_native_hawaiian_or_other_pacific_islander_male_young_adult_50.png",
+    "4.png": "pride_white_female_middle-aged_adult_45.png"
+  },
+  "sadness": {
+    "1.png": "sadness_american_indian_or_alaska_native_female_older_adult_12.png",
+    "2.png": "sadness_native_hawaiian_or_other_pacific_islander_male_middle-aged_adult_37.png",
+    "3.png": "sadness_two_or_more_races_male_young_adult_36.png",
+    "4.png": "sadness_white_male_teenager_70.png"
+  },
+  "shame": {
+    "1.png": "shame_asian_female_young_adult_21.png",
+    "2.png": "shame_black_male_older_adult_44.png",
+    "3.png": "shame_two_or_more_races_female_teenager_28.png",
+    "4.png": "shame_white_female_older_adult_85.png"
+  },
+  "surprise": {
+    "1.png": "surprise_black_male_older_adult_73.png",
+    "2.png": "surprise_hispanic-latino_female_older_adult_14.png",
+    "3.png": "surprise_hispanic-latino_male_teenager_6.png",
+    "4.png": "surprise_two_or_more_races_male_teenager_59.png"
+  }
+}

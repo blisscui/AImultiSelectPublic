@@ -1,0 +1,141 @@
+{
+  "sanity": {
+    "n_participants": 112,
+    "n_trials": 5824,
+    "accuracy_tie_inclusive": 0.45501373626373626,
+    "accuracy_strict_top1_firsttie": 0.43063186813186816,
+    "cluster_agreement_top1": 0.868646978021978,
+    "m04_aq_total": {
+      "beta": 0.05114180113117731,
+      "se": 0.01703671163797365,
+      "z": 3.001858704774094,
+      "p": 0.002683366925076234,
+      "converged": true
+    },
+    "m04_aq_social": {
+      "beta": 0.20285875783949234,
+      "se": 0.04495684355249813,
+      "z": 4.5122998371227965,
+      "p": 6.412844445117672e-06,
+      "converged": true
+    }
+  },
+  "usage": {
+    "sliders_used_mean": 2.4450549450549453,
+    "sliders_used_median": 2.0,
+    "pct_trials_1": 0.31473214285714285,
+    "pct_trials_2": 0.3047733516483517,
+    "pct_trials_3plus": 0.3804945054945055,
+    "pct_trials_tied_top": 0.07469093406593406,
+    "rating_mass_outside_top_mean": 0.299873677213205,
+    "participant_mean_sliders_range": [
+      1.0,
+      7.153846153846154
+    ]
+  },
+  "forced_choice_contempt": [
+    {
+      "predictor": "aq_total",
+      "slider_beta": 0.05114180113117731,
+      "slider_z": 3.001858704774094,
+      "slider_p": 0.002683366925076234,
+      "fc_lmm_beta": 0.0028592672575453865,
+      "fc_lmm_z": 1.4794164622131039,
+      "fc_lmm_p": 0.1390290430077211,
+      "fc_logit_OR": 1.024237264995032,
+      "fc_logit_z": 0.7267960912489679,
+      "fc_logit_p": 0.4673508779097342
+    },
+    {
+      "predictor": "aq_social",
+      "slider_beta": 0.20285875783949234,
+      "slider_z": 4.5122998371227965,
+      "slider_p": 6.412844445117672e-06,
+      "fc_lmm_beta": 0.013933852216900968,
+      "fc_lmm_z": 2.730652851037436,
+      "fc_lmm_p": 0.006320901417177102,
+      "fc_logit_OR": 1.1784789997340375,
+      "fc_logit_z": 2.098308256908382,
+      "fc_logit_p": 0.03587792360679095
+    },
+    {
+      "predictor": "aq_communication",
+      "slider_beta": 0.16967578570288533,
+      "slider_z": 3.528268844787091,
+      "slider_p": 0.0004182870959683598,
+      "fc_lmm_beta": 0.006174075481112856,
+      "fc_lmm_z": 1.1312802306033574,
+      "fc_lmm_p": 0.2579371624592084,
+      "fc_logit_OR": 1.0335117101032327,
+      "fc_logit_z": 0.31924701973993097,
+      "fc_logit_p": 0.7495392042820326
+    }
+  ],
+  "cluster_recovery": {
+    "slider_partition_reproduced_ARI": 1.0,
+    "forced_choice_partition": [
+      [
+        "awe",
+        "fear",
+        "interest",
+        "surprise"
+      ],
+      [
+        "embarrassment",
+        "sadness",
+        "shame"
+      ],
+      [
+        "anger",
+        "contempt",
+        "disgust"
+      ],
+      [
+        "amusement",
+        "happiness",
+        "pride"
+      ]
+    ],
+    "forced_choice_vs_slider_ARI": 0.7523809523809524
+  },
+  "norms": {
+    "n_faces": 52,
+    "parse_failures": 0,
+    "agreement_range": [
+      0.026785714285714284,
+      0.9553571428571429
+    ],
+    "faces_modal_top_equals_target": 24
+  },
+  "cluster_chance": {
+    "observed": 0.868646978021978,
+    "n_random_partitions": 10000,
+    "null_mean": 0.5398337396978021,
+    "null_95th": 0.6466432005494505,
+    "null_max": 0.8262362637362637,
+    "p_perm": 9.999000099990002e-05,
+    "uniform_random_responding": 0.2544510777683855,
+    "emotion_level_chance": 0.07692307692307693,
+    "emotion_level_observed": 0.43063186813186816
+  },
+  "sensitivity": {
+    "authenticity_logodds_per_point": {
+      "se": 0.007230733745179142,
+      "mde80": 0.020257516776604506,
+      "mde90": 0.02343853587352004
+    },
+    "aq_total_x_contempt_rating_per_AQpoint": {
+      "se": 0.0170367116379736,
+      "mde80": 0.047729799490200016,
+      "mde90": 0.05522476569679963
+    },
+    "aq_social_x_contempt_rating_per_point": {
+      "se": 0.0449568435524981,
+      "mde80": 0.12595042834969597,
+      "mde90": 0.14572830745814563
+    },
+    "authenticity_OR_per_point_mde80": 1.0204640928175008,
+    "between_participant_r_mde80_N112": 0.26208250409018713,
+    "note": "MDE = (z_.975 + z_power) x SE, using SEs already reported; conditional on the design, not a post hoc power estimate."
+  }
+}

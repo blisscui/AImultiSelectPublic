@@ -1,0 +1,165 @@
+{
+  "n_trials": 5824,
+  "n_pids": 112,
+  "n_contempt_trials": 448,
+  "results": [
+    {
+      "spec": "continuous AQ (primary)",
+      "aq_predictor": "aq_total_centered",
+      "beta_aq_off_target": 0.003197946636348026,
+      "p_aq_off_target": 0.7267984398075289,
+      "beta_target": 0.7529494026644077,
+      "p_target": 7.131443994833413e-14,
+      "beta_aq_x_target": 0.05114180113117731,
+      "p_aq_x_target": 0.002683366925076234,
+      "n_trials": 5824,
+      "converged": true
+    },
+    {
+      "spec": "continuous aq_social",
+      "aq_predictor": "aq_social_centered",
+      "beta_aq_off_target": -0.01515631173204235,
+      "p_aq_off_target": 0.5318205373133397,
+      "beta_target": 0.7531123808935198,
+      "p_target": 6.65655498588857e-14,
+      "beta_aq_x_target": 0.20285875783949234,
+      "p_aq_x_target": 6.412844445117672e-06,
+      "n_trials": 5824,
+      "converged": true
+    },
+    {
+      "spec": "continuous aq_attn_switch",
+      "aq_predictor": "aq_attn_switch_centered",
+      "beta_aq_off_target": 0.010438742918141838,
+      "p_aq_off_target": 0.6967607448833588,
+      "beta_target": 0.7529543736618023,
+      "p_target": 7.400260491397782e-14,
+      "beta_aq_x_target": 0.06122701221897816,
+      "p_aq_x_target": 0.21912792219052013,
+      "n_trials": 5824,
+      "converged": true
+    },
+    {
+      "spec": "continuous aq_attn_detail",
+      "aq_predictor": "aq_attn_detail_centered",
+      "beta_aq_off_target": -0.01623364145558841,
+      "p_aq_off_target": 0.5530419607516496,
+      "beta_target": 0.7530725826012777,
+      "p_target": 7.294246584305774e-14,
+      "beta_aq_x_target": -0.08238744326382082,
+      "p_aq_x_target": 0.10611202660257449,
+      "n_trials": 5824,
+      "converged": true
+    },
+    {
+      "spec": "continuous aq_communication",
+      "aq_predictor": "aq_communication_centered",
+      "beta_aq_off_target": 0.007285999594664147,
+      "p_aq_off_target": 0.7779898403625465,
+      "beta_target": 0.7529058053747385,
+      "p_target": 7.033477764001462e-14,
+      "beta_aq_x_target": 0.16967578570288533,
+      "p_aq_x_target": 0.0004182870959683598,
+      "n_trials": 5824,
+      "converged": true
+    },
+    {
+      "spec": "continuous aq_imagination",
+      "aq_predictor": "aq_imagination_centered",
+      "beta_aq_off_target": 0.08871737905609992,
+      "p_aq_off_target": 0.017817171018622326,
+      "beta_target": 0.7530545619025208,
+      "p_target": 7.382066619004254e-14,
+      "beta_aq_x_target": 0.04964373763399841,
+      "p_aq_x_target": 0.4872177407534122,
+      "n_trials": 5824,
+      "converged": true
+    },
+    {
+      "spec": "cutoff 26 (Woodbury-Smith)",
+      "aq_predictor": "aq_group_26",
+      "beta_aq_off_target": -0.008258663132320543,
+      "p_aq_off_target": 0.9553396834506379,
+      "beta_target": 0.6199544846026487,
+      "p_target": 1.6381141201811924e-08,
+      "beta_aq_x_target": 0.8279986158509988,
+      "p_aq_x_target": 0.002502039630499666,
+      "n_trials": 5824,
+      "converged": true
+    },
+    {
+      "spec": "cutoff 32 (Baron-Cohen)",
+      "aq_predictor": "aq_group_32",
+      "beta_aq_off_target": -0.5101520786633741,
+      "p_aq_off_target": 0.12490165632421318,
+      "beta_target": 0.7437342618055355,
+      "p_target": 3.1326430310847944e-13,
+      "beta_aq_x_target": 0.3465435159722426,
+      "p_aq_x_target": 0.5783340113101296,
+      "n_trials": 5824,
+      "converged": true
+    },
+    {
+      "spec": "median split",
+      "aq_predictor": "aq_group_median",
+      "beta_aq_off_target": 0.0015184817831002673,
+      "p_aq_off_target": 0.9888542262094592,
+      "beta_target": 0.45445433853215045,
+      "p_target": 0.0008539546501317716,
+      "beta_aq_x_target": 0.6556657033663719,
+      "p_aq_x_target": 0.0011680908977722427,
+      "n_trials": 5824,
+      "converged": true
+    },
+    {
+      "spec": "continuous + stimulus_FE",
+      "aq_predictor": "aq_total_centered",
+      "beta_aq_off_target": 0.0031768493678359195,
+      "p_aq_off_target": 0.7328940597723002,
+      "beta_target": null,
+      "p_target": null,
+      "beta_aq_x_target": 0.05116289839968946,
+      "p_aq_x_target": 0.0014583336955636154,
+      "n_trials": 5824,
+      "converged": true
+    }
+  ],
+  "per_stimulus": [
+    {
+      "image_pathname": "/images/contempt/1.png",
+      "mean_High": 2.6944444444444446,
+      "mean_Low": 1.4627659574468086,
+      "std_High": 2.8857606240097198,
+      "std_Low": 2.403222927499393,
+      "count_High": 18.0,
+      "count_Low": 94.0
+    },
+    {
+      "image_pathname": "/images/contempt/2.png",
+      "mean_High": 2.3055555555555554,
+      "mean_Low": 1.3829787234042554,
+      "std_High": 3.139590123533779,
+      "std_Low": 2.8439953079023175,
+      "count_High": 18.0,
+      "count_Low": 94.0
+    },
+    {
+      "image_pathname": "/images/contempt/3.png",
+      "mean_High": 1.3611111111111112,
+      "mean_Low": 1.127659574468085,
+      "std_High": 2.267452285998769,
+      "std_Low": 2.292972164076556,
+      "count_High": 18.0,
+      "count_Low": 94.0
+    },
+    {
+      "image_pathname": "/images/contempt/4.png",
+      "mean_High": 2.1944444444444446,
+      "mean_Low": 1.303191489361702,
+      "std_High": 3.1395901235337793,
+      "std_Low": 2.484595643424628,
+      "count_High": 18.0,
+      "count_Low": 94.0
+    }
+  ]
+}
