@@ -20,7 +20,7 @@ export default async function handler(
   const ALLOWED_ORIGINS = [
     'http://localhost:3000',
     'http://localhost:5173',
-    'https://multi-select-emotions.vercel.app' // NO trailing slash
+    'https://YOUR-DEPLOYMENT.vercel.app' // replace with your own deployment address (no trailing slash)
   ];
 
   const isAllowed = ALLOWED_ORIGINS.includes(origin);
