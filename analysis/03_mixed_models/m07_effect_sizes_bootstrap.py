@@ -253,7 +253,7 @@ def m04_contempt_extras(df: pd.DataFrame, rng) -> dict:
     p = float(fit.pvalues[focal_term])
 
     # Marginal R² approximation (variance attributable to fixed effects only)
-    fitted_fe = fit.fittedvalues  # full fitted including BLUPs
+    # (fittedvalues not needed; fixed-effect predictions are computed directly below)
     # statsmodels MixedLM fittedvalues includes random effects; back out by
     # computing X @ beta directly
     X_design = fit.model.exog

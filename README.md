@@ -2,7 +2,7 @@
 
 Materials, data and analysis code for:
 
-> Cui, B., & Bex, P. (in preparation). *[Title to be confirmed]*. Submitted to *Behavior Research Methods*.
+> Cui, B., & Bex, P. (submitted). *Beyond forced choice: Multi-select emotion ratings of AI-generated faces*. Manuscript submitted to *Behavior Research Methods*.
 
 Participants rated each of 52 AI-generated faces on 13 emotion sliders (0–10) and one authenticity slider,
 instead of choosing a single emotion label. This repository contains everything needed to run the task,
@@ -54,9 +54,22 @@ python -m venv .venv
 bash analysis/reproducibility/run_all.sh     # about 5 minutes; rebuilds every output/ folder
 ```
 
-Random seeds are fixed in `analysis/reproducibility/seeds.json`. `analysis/07_brm_additions/` contains the
-forced-choice simulation (each trial reduced to its single highest-rated emotion), the stimulus norms,
-the chance baseline for cluster agreement, design sensitivity, and between-participant agreement.
+Reproducibility note: re-running the full pipeline from this repository reproduces the committed outputs to within
+0.1%. Two expected differences: (1) comparison columns against an earlier, non-public analysis (`legacy_*` fields in
+`01`/`02`/`03` outputs) are skipped because those files are not included; (2) on Linux, the participant random-intercept
+variance in the contempt × Social-Skill mixed model (`m07`) converges to zero rather than 0.24 (macOS), which changes its
+standard error in the fourth decimal (0.0445 vs. 0.0450) and leaves the coefficient and bootstrap interval unchanged.
+
+Random seeds are fixed in `analysis/reproducibility/seeds.json`. `analysis/07_brm_additions/` contains the analyses
+added for the article:
+
+| Script | What it does |
+|---|---|
+| `b01_brm_additions.py` | Slider use; forced-choice simulation (each trial reduced to its highest-rated emotion); per-face norms; chance baseline; design sensitivity |
+| `b02_between_person_agreement.py` | How far participants agree with one another about each face |
+| `b03_cluster_sum_agreement.py` | Cluster-level agreement from cluster-summed ratings (ties get fractional credit) and its random-partition baseline |
+| `b04_aq_reliability.py` | Cronbach's alpha for the AQ total and subscales |
+| `fig_b01_*.py`, `fig_b04_*.py` | Figures 2, 5 and 6 of the article |
 
 ## Running the experiment
 
@@ -67,13 +80,14 @@ npm run dev          # local version at http://localhost:5173
 ```
 
 To save responses, deploy to Vercel with a `DATABASE_URL` environment variable pointing to a PostgreSQL
-database (the study used Supabase). Add your deployment's address to `ALLOWED_ORIGINS` in `api/save-results.ts`.
+database (the study used Supabase), and replace the address in `ALLOWED_ORIGINS` in `api/save-results.ts` with your own.
+The original study deployment is no longer collecting data.
 To use different faces, replace the images in `app/public/images/<emotion>/`.
 
 ## Ethics
 
-Approved by the Northeastern University Institutional Review Board (Protocol 14-09-16). Participants gave
-informed consent, and the de-identified data are shared under the terms of that approval.
+Approved by the Northeastern University Institutional Review Board (IRB 14-09-16). Participants gave
+written informed consent, and the de-identified data are shared under the terms of that approval.
 
 ## Licence
 
