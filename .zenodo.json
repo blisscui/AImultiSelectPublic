@@ -1,0 +1,33 @@
+{
+  "title": "Materials, data, and code for \"Beyond forced choice: Multi-select emotion ratings of AI-generated faces\"",
+  "upload_type": "software",
+  "description": "Web application, 52 AI-generated face stimuli (with the full pool of 100 candidates, generation script, and prompts), per-face rating norms, de-identified data from 112 participants, and the complete analysis pipeline for a multi-select emotion-rating study in which participants rated each face on 13 emotion sliders and an authenticity slider.",
+  "creators": [
+    {
+      "name": "Cui, Bliss",
+      "affiliation": "Northeastern University",
+      "orcid": "0009-0000-7773-6532"
+    },
+    {
+      "name": "Bex, Peter",
+      "affiliation": "Northeastern University",
+      "orcid": "0000-0001-7561-7695"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "facial emotion perception",
+    "multi-select rating",
+    "AI-generated faces",
+    "stimulus norms",
+    "Autism-Spectrum Quotient",
+    "open materials"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.64898/2026.06.02.729704",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}

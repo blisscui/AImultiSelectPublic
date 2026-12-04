@@ -2,7 +2,7 @@
 
 Materials, data and analysis code for:
 
-> Cui, B., & Bex, P. (submitted). *Beyond forced choice: Multi-select emotion ratings of AI-generated faces*. Manuscript submitted to *Behavior Research Methods*.
+> Cui, B., & Bex, P. *Beyond forced choice: Multi-select emotion ratings of AI-generated faces*. Preprint: https://doi.org/10.64898/2026.06.02.729704
 
 Participants rated each of 52 AI-generated faces on 13 emotion sliders (0–10) and one authenticity slider,
 instead of choosing a single emotion label. This repository contains everything needed to run the task,
